@@ -1,0 +1,22 @@
+{
+  "name": "plugin-ixn-translation-new",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "postinstall": "flex-plugin pre-script-check"
+  },
+  "dependencies": {
+    "@twilio/flex-plugin": "7.1.0",
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "prop-types": "^15.7.2",
+    "@twilio-paste/core": "^15.3.1",
+    "@twilio-paste/icons": "^9.2.0"
+  },
+  "devDependencies": {
+    "@twilio/flex-plugin-scripts": "7.1.0",
+    "@twilio/flex-ui": "2.17.1",
+    "react-test-renderer": "17.0.2"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
